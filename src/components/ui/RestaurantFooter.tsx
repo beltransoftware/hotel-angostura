@@ -36,7 +36,7 @@ export default function RestaurantFooter() {
             <ul className="space-y-4 font-sans text-sm text-gray-400">
               <li className="flex items-start">
                 <MapPin size={18} className="mr-2 mt-0.5 text-white shrink-0" />
-                <span>Represa de la Angostura, Cochabamba, Bolivia</span>
+                <span>orillas de la laguna Angostura, Cochabamba, Bolivia</span>
               </li>
               <li className="flex items-center">
                 <Phone size={18} className="mr-2 text-white shrink-0" />

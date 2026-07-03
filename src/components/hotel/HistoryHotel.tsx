@@ -29,9 +29,7 @@ export default function HistoryHotel() {
                 Cada rincón ha sido diseñado pensando en tu descanso, utilizando materiales nobles que respetan el entorno y colores que invitan a la relajación. Ven a vivir una experiencia donde el tiempo parece detenerse, dejándote envolver por atardeceres dorados y la brisa fresca del lago.
               </p>
             </div>
-            <div className="pt-4">
-              <span className="font-serif italic text-2xl text-angostura-orange">Familia Fundadora</span>
-            </div>
+
           </motion.div>
 
           {/* Image Composition */}
@@ -40,19 +38,19 @@ export default function HistoryHotel() {
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true, margin: "-100px" }}
             transition={{ duration: 0.8 }}
-            className="lg:w-1/2 relative h-[500px] w-full mt-12 lg:mt-0"
+            className="lg:w-1/2 relative h-[350px] sm:h-[450px] lg:h-[500px] w-full mt-12 lg:mt-0"
           >
             {/* Main large image */}
             <img
               src="/images/hotel/history-1.jpg"
               alt="Vista exterior del hotel"
-              className="absolute top-0 right-0 w-[85%] md:w-[80%] h-[350px] md:h-[400px] object-cover rounded-2xl shadow-2xl"
+              className="absolute top-0 right-0 w-[85%] md:w-[80%] h-[250px] sm:h-[300px] lg:h-[400px] object-cover rounded-2xl shadow-2xl"
             />
             {/* Overlapping smaller image */}
             <img
               src="/images/hotel/history-2.jpg"
               alt="Detalle interior exclusivo"
-              className="absolute bottom-0 left-0 w-[70%] md:w-[60%] h-[250px] md:h-[300px] object-cover rounded-2xl shadow-[0_20px_50px_rgba(0,0,0,0.3)] border-8 border-angostura-cream z-10"
+              className="absolute bottom-0 left-0 w-[70%] md:w-[60%] h-[180px] sm:h-[220px] lg:h-[300px] object-cover rounded-2xl shadow-[0_20px_50px_rgba(0,0,0,0.3)] border-8 border-angostura-cream z-10"
             />
 
             {/* Decorative block */}

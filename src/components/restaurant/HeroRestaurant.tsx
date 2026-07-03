@@ -55,7 +55,7 @@ export default function HeroRestaurant() {
           className="text-white font-serif text-6xl md:text-8xl font-black leading-none mb-8 drop-shadow-2xl"
         >
           Cabaña <br />
-          <span className="text-transparent bg-clip-text bg-gradient-to-r from-angostura-orange to-angostura-green">Las Gaviotas</span>
+          <span className="text-white">Las Gaviotas</span>
         </motion.h1>
         
         <motion.div

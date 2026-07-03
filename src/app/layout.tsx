@@ -15,7 +15,7 @@ const playfair = Playfair_Display({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://hotel-angostura.com'),
+  metadataBase: new URL('https://hotelangosturacochabamba.cloud'),
   title: {
     default: "Hotel Angostura & Restaurante Las Gaviotas",
     template: "%s | Hotel Angostura"
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Hotel Angostura & Restaurante Las Gaviotas",
     description: "Una experiencia de exclusividad y tradición a orillas de la represa de la Angostura en Cochabamba. El lugar perfecto para tu descanso.",
-    url: "https://hotel-angostura.com", // Puedes cambiar esto por el dominio real
+    url: "https://hotelangosturacochabamba.cloud",
     siteName: "Hotel Angostura",
     images: [
       {

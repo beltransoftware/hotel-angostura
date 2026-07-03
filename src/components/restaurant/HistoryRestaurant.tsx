@@ -38,7 +38,7 @@ export default function HistoryRestaurant() {
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true, margin: "-100px" }}
             transition={{ duration: 0.8 }}
-            className="lg:w-1/2 relative w-full h-[400px]"
+            className="lg:w-1/2 relative w-full h-[280px] sm:h-[350px] lg:h-[400px]"
           >
             <img 
               src="/images/restaurant/history-1.jpg" 
@@ -80,7 +80,7 @@ export default function HistoryRestaurant() {
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true, margin: "-100px" }}
             transition={{ duration: 0.8 }}
-            className="lg:w-1/2 relative w-full h-[450px]"
+            className="lg:w-1/2 relative w-full h-[280px] sm:h-[350px] lg:h-[450px]"
           >
             <div className="absolute inset-0 bg-angostura-dark rounded-sm flex items-center justify-center overflow-hidden">
                {/* This can be a placeholder for the historical photos provided in the PDF */}
